@@ -7,8 +7,9 @@
 ## Что здесь лежит
 
 - `index.html` — главная страница курса и карта устройства ядра Linux.
-- `01/`, `02/`, `03/`, `04/`, `4.5/` — собранные презентации открытых лекций (Slidev).
+- `01/`, `02/`, `03/`, `04/`, `4.5/`, `05/` — собранные презентации открытых лекций (Slidev).
 - `04/examples.tar.gz` — примеры к лекции 04 (после распаковки — `Chapter 04/`).
+- `05/examples.tar.gz` — примеры к лекции 05 (после распаковки — `Chapter 05/`).
 
 Файл собран из исходников курса: `scripts/build-site.mjs` и `decks.json`.
 Править `index.html` руками бессмысленно — при следующей публикации он
@@ -23,6 +24,13 @@
 mkdir -p ~/build-lab && cd ~/build-lab
 curl -LO https://efreit0r.github.io/Programming-in-Linux/04/examples.tar.gz
 tar xzf examples.tar.gz    # появится каталог «Chapter 04»
+```
+
+```bash
+# лекция 05
+mkdir -p ~/build-lab && cd ~/build-lab
+curl -LO https://efreit0r.github.io/Programming-in-Linux/05/examples.tar.gz
+tar xzf examples.tar.gz    # появится каталог «Chapter 05»
 ```
 
 Внутри архива нет результатов сборки: `make clean` перед упаковкой уже сделан.
