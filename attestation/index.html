@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Промежуточная аттестация — Программирование в Linux</title>
+<style>
+  :root { --wine:#923826; --wine-dark:#7a2a1c; --gold:#d3b25f; --tint:#f8f1f1; --muted:#6f6f6f; --line:rgba(146,56,38,.18); }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Liberation Sans","DejaVu Sans",system-ui,sans-serif; background:var(--tint); color:#181818; line-height:1.55; }
+  header { background:radial-gradient(120% 120% at 10% 0%, #a8442f 0%, var(--wine) 45%, var(--wine-dark) 100%); color:#fff; padding:2.8rem 1.5rem 2.2rem; }
+  .wrap, main { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; }
+  .kicker { font-size:.72rem; letter-spacing:.32em; text-transform:uppercase; color:var(--gold); margin:0 0 .8rem; }
+  h1 { font-size: clamp(1.5rem, 4vw, 2.2rem); margin:0; line-height:1.15; }
+  main { padding-top: 2rem; padding-bottom: 3rem; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.2rem 1.4rem; margin:0 0 1rem; }
+  .btn { display:inline-block; background:var(--wine); color:#fff; text-decoration:none; padding:.6rem 1.1rem; border-radius:8px; font-weight:600; }
+  .btn:hover { background:var(--wine-dark); }
+  code { font-family:"Liberation Mono","DejaVu Sans Mono",monospace; font-size:.85em; background:rgba(146,56,38,.08); color:var(--wine); border-radius:4px; padding:.05em .35em; }
+  pre { background:var(--tint); border:1px solid var(--line); border-radius:8px; padding:.7rem 1rem; overflow:auto; }
+  pre code { background:none; padding:0; }
+  ul { padding-left:1.2rem; margin:.4rem 0 0; }
+  li { margin:.25rem 0; }
+  .muted { color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="kicker">СПбГУ · Программирование в Linux</p>
+  <h1>Промежуточная аттестация по лекциям 1–4</h1>
+</div></header>
+<main>
+  <div class="card">
+    <p>Один файл, устанавливать ничего не нужно — нужен только <code>python3</code>.</p>
+    <p><a class="btn" href="./attestation.py" download>↓ скачать attestation.py</a></p>
+    <pre><code>python3 attestation.py</code></pre>
+    <p class="muted">Результат сохраняется в папку <code>vk workspace</code> рядом с тем местом, откуда запускали тест, — этот файл и нужно сдать преподавателю.</p>
+  </div>
+  <div class="card">
+    <b>Как проходит</b>
+    <ul>
+      <li>16 вопросов по лекциям 1–4: история Linux, командная строка, Bash, сборка программ.</li>
+      <li>На всё — 30 минут, таймер виден в строке ответа.</li>
+      <li>Ответ принимается один раз: вернуться и исправить нельзя.</li>
+      <li>Порог — 60% правильных ответов.</li>
+      <li><b>Выйти нельзя:</b> <code>Ctrl+C</code>, <code>Ctrl+D</code> и закрытие терминала означают, что попытка прервана.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <b>Для преподавателя</b>
+    <ul>
+      <li><code>ATTESTATION_MINUTES=45 python3 attestation.py</code> — другое время.</li>
+      <li><code>ATTESTATION_OUT="$HOME/результаты" python3 attestation.py</code> — другая папка для результатов.</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>
